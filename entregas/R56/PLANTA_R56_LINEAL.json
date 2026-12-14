@@ -26,13 +26,13 @@
       "name": "Bandeja/Tolva receptora en cola C03",
       "anchors": {
         "inlet": [
-          37338.669863314266,
-          -636.091082239669,
+          35599.8905420635,
+          -502.1358901726271,
           694.0584654039698
         ],
         "outlet": [
-          37338.669863314266,
-          -636.091082239669,
+          35599.8905420635,
+          -502.1358901726271,
           706.0584654039698
         ]
       }
@@ -238,12 +238,12 @@
     "revision": "R56",
     "status": "Propuesta de implantación",
     "approvedForFabrication": false,
-    "note": "C07 descarga los finos directamente a la artesa por una guía corta."
+    "note": "Tren de secado independiente en el eje longitudinal de la planta. Luz entre conjuntos de 2500 mm."
   },
   "schemaVersion": 2,
   "catalogVersion": "r30-3d-v1",
   "name": "PLANTA BRIQUETADORA",
-  "referenceRevision": "r56-lineal-giro-n-final-uniones-hlr-lateral-fotos-acceso-l-copia-tolva200-cintas-accesos-mejoras",
+  "referenceRevision": "r56-lineal-giro-n-final-uniones-hls-lateral-fotos-acceso-l-copia-tolva200-cintas-accesos-mejoras",
   "reserve": 72000,
   "limit": 75000,
   "equipment": [
@@ -314,10 +314,10 @@
     {
       "id": "secador",
       "name": "Secador de malla GX-20×6",
-      "x": 37318.669863314266,
-      "y": -12167.801759429858,
+      "x": 47131.60121925369,
+      "y": -522.1358901726271,
       "base": 0,
-      "yaw": -90,
+      "yaw": 0,
       "width": 2800,
       "structure": {
         "width": 2800,
@@ -468,13 +468,13 @@
       "id": "C03",
       "name": "Carga propia del secador · malla inoxidable",
       "tail": [
-        37318.669863314266,
-        -502.09108223966905,
+        35465.8905420635,
+        -522.1358901726271,
         561
       ],
       "length": 11800,
       "pitch": 12.823029324612786,
-      "yaw": -90,
+      "yaw": 0,
       "radius": 94,
       "width": 2500,
       "outer": 3000,
@@ -506,13 +506,13 @@
       "id": "C04",
       "name": "Descarga del secador · horizontal + elevación",
       "tail": [
-        37318.669863314266,
-        -32767.801759429858,
+        67731.60121925369,
+        -522.1358901726271,
         400
       ],
       "length": 4302.229236513628,
       "pitch": 14.983179812564643,
-      "yaw": -90,
+      "yaw": 0,
       "radius": 75,
       "width": 450,
       "outer": 500,
@@ -906,8 +906,8 @@
         "owner": "BANDEJA_TOLVA_RECEPCION_C03",
         "feature": "outlet",
         "local": [
-          37338.669863314266,
-          -636.091082239669,
+          35599.8905420635,
+          -502.1358901726271,
           706.0584654039698
         ]
       },
@@ -1174,8 +1174,8 @@
       "id": "C03-carga",
       "name": "Carga de lotes oreados",
       "offset": [
-        35718.669863314266,
-        -406.6678827584692,
+        35099.8905420635,
+        -8322.135890172627,
         0
       ],
       "size": [
